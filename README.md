@@ -5,7 +5,7 @@ K-Digital Training 과정과 교내 프로젝트에서 웹서비스 4개와 Andr
 
 Email: ddd041128@gmail.com
 
-Portfolio: [euna0428-portfolio-sepherd.vercel.app](https://euna0428-portfolio-sepherd.vercel.app/)
+Portfolio: [eunah-backend-portfolio.pages.dev](https://eunah-backend-portfolio.pages.dev/)
 
 <br>
 

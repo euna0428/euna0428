@@ -1,9 +1,7 @@
 ## 이은아 · 신입 Java 백엔드 개발자
 
 백석대학교 첨단IT학부 빅데이터전공 4학년(2027년 2월 졸업 예정)입니다.
-K-Digital Training 과정과 교내 프로젝트에서 웹서비스 4개와 Android 앱 1개를 만들었고, 그중 네 팀에서 팀장이나 PM을 맡았습니다.
-
-Email: ddd041128@gmail.com
+K-Digital Training 과정과 교내 프로젝트에서 웹서비스 5개와 Android 앱 1개를 만들었고, 그중 다섯 팀에서 팀장, PM, PL을 맡았습니다.
 
 Portfolio: [eunah-backend-portfolio.pages.dev](https://eunah-backend-portfolio.pages.dev/)
 
@@ -28,6 +26,7 @@ Portfolio: [eunah-backend-portfolio.pages.dev](https://eunah-backend-portfolio.p
 ![Docker · Compose](https://img.shields.io/badge/Docker%20%C2%B7%20Compose-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![nginx](https://img.shields.io/badge/nginx-009639?style=flat-square&logo=nginx&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Cloudflare Pages](https://img.shields.io/badge/Cloudflare%20Pages-F38020?style=flat-square&logo=cloudflarepages&logoColor=white)
 
 **DB · Data**&nbsp;
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
@@ -50,6 +49,7 @@ Portfolio: [eunah-backend-portfolio.pages.dev](https://eunah-backend-portfolio.p
 **Tools · AI**&nbsp;
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)
 ![Kakao API](https://img.shields.io/badge/Kakao%20API-FFCD00?style=flat-square&logo=kakao&logoColor=black)
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?style=flat-square&logo=openai&logoColor=white)
@@ -62,6 +62,7 @@ Portfolio: [eunah-backend-portfolio.pages.dev](https://eunah-backend-portfolio.p
 
 | 프로젝트 | 무엇을 만들었나 | 내 역할 | 기간 · 인원 |
 |---|---|---|---|
+| **[저격증](https://github.com/euna0428/cert-sniper)** | 전공·학년에 맞는 국가자격증을 추천하고 시험일정·합격률을 보여 주는 웹서비스 | PL, 자격증 추천 REST API, 팀 공용 DB 설계(테이블 54개에서 31개로 정리), Cloudflare Pages 배포 | 2026.08 ~ 12 · 5인 |
 | **[지출메이트](https://github.com/Seven-Eleven-team/seveneleven)** | 지출과 구독 서비스를 한곳에서 관리하는 웹서비스 | PM·최종 발표, 회원가입·로그인·커뮤니티, 마감 직전 팀원 기능의 저장 오류 수정 | 2026.03 ~ 06 · 7인<br>K-Digital Training 단기 |
 | **[PlanTrip](https://github.com/hoyoung6604/plantrip)** | 여행지 찾기부터 일정·후기까지 이어지는 여행 플래너 | 중반부터 팀장, 메인·로그인·후기·고객센터·관리자 화면, 4명의 코드를 세 차례 병합 | 2025.08 ~ 2026.03 · 4인<br>K-Digital Training 장기 |
 | **[학과별 노트북 추천](https://github.com/euna0428/Python_laptop_recommender_project)** | 학과·예산·운영체제를 고르면 노트북 5개를 추천하는 웹서비스<br>[바로 써 보기](https://laptop-recommender-rosy.vercel.app) | 단독 개발: React 5단계 입력 화면, FastAPI API 4개, 추천 규칙 7,227건 검증, Vercel 배포, Linux(Ubuntu)에 nginx·Docker Compose로 배포 | 2026.03 ~ 06 · 개인 |

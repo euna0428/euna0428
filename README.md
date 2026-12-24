@@ -65,8 +65,8 @@ Portfolio: [eunah-backend-portfolio.pages.dev](https://eunah-backend-portfolio.p
 | **[저격증](https://github.com/euna0428/cert-sniper)** | 전공·학년에 맞는 국가자격증을 추천하고 시험일정·합격률을 보여 주는 웹서비스 | PL, 자격증 추천 REST API, 팀 공용 DB 설계(테이블 54개에서 31개로 정리), Cloudflare Pages 배포 | 2026.08 ~ 12 · 5인 |
 | **[지출메이트](https://github.com/Seven-Eleven-team/seveneleven)** | 지출과 구독 서비스를 한곳에서 관리하는 웹서비스 | PM·최종 발표, 회원가입·로그인·커뮤니티, 마감 직전 팀원 기능의 저장 오류 수정 | 2026.03 ~ 06 · 7인<br>K-Digital Training 단기 |
 | **[PlanTrip](https://github.com/hoyoung6604/plantrip)** | 여행지 찾기부터 일정·후기까지 이어지는 여행 플래너 | 중반부터 팀장, 메인·로그인·후기·고객센터·관리자 화면, 4명의 코드를 세 차례 병합 | 2025.08 ~ 2026.03 · 4인<br>K-Digital Training 장기 |
-| **[학과별 노트북 추천](https://github.com/euna0428/Python_laptop_recommender_project)** | 학과·예산·운영체제를 고르면 노트북 5개를 추천하는 웹서비스<br>[바로 써 보기](https://laptop-recommender-rosy.vercel.app) | 단독 개발: React 5단계 입력 화면, FastAPI API 4개, 추천 규칙 7,227건 검증, Vercel 배포, Linux(Ubuntu)에 nginx·Docker Compose로 배포 | 2026.03 ~ 06 · 개인 |
-| **[RoadSafe](https://github.com/euna0428/RoadSafe-BigData)** | 교통사고 위험구간 13,935개를 만들고, 경로 위 위험구간을 음성으로 알리는 웹서비스 | PM, 데이터 수집·전처리, 위험도 분석, Kakao 지도·경로 연동 | 2026.03 ~ 06 · 4인 |
+| **[학과별 노트북 추천](https://github.com/euna0428/Python_laptop_recommender_project)** | 학과·예산·운영체제를 고르면 노트북 5개를 추천하는 웹서비스<br>[바로 써 보기](https://laptop-recommender-rosy.vercel.app) | 단독 개발: React 5단계 입력 화면, FastAPI API 4개, 추천 규칙 7,227건 검증, Vercel 배포, WSL2(Ubuntu)에서 Docker Compose·nginx로 실행 점검 | 2026.03 ~ 06 · 개인 |
+| **[RoadSafe](https://github.com/euna0428/RoadSafe-BigData)** | 교통사고 위험구간 13,935개를 만들고, 경로 위 위험구간을 음성으로 알리는 웹서비스 | 팀장, 데이터 수집·전처리, 위험도 분석, Kakao 지도·경로 연동 | 2026.03 ~ 06 · 4인 |
 | **[Clo-ver](https://github.com/Bu-FitFlow/Clo-ver)** | 퍼스널 컬러·체형 진단과 의류 중고거래 Android 앱 | 조장, Kotlin·Jetpack Compose로 진단·홈·상품·채팅 화면, 팀원 PR 16건 병합 | 2026.03 ~ 06 · 8인<br>캡스톤 디자인 |
 | **[물류센터 DB](https://github.com/euna0428/CouPang-DB-Project)** | 알바생·물류센터·업무·근무 4개 테이블 설계와 SQL 25문제 | 개인 과제: ERD 설계, JOIN·HAVING·서브쿼리 작성 | 수업 과제 · 개인 |
 | **식물 AI** | 센서·급수 기록으로 토양 수분과 환경 상태를 진단하는 모델 | 센서 JSON 적재·전처리, 토양 수분 회귀, 환경 상태 분류 | 2025.03 ~ 06 · 3인 |
